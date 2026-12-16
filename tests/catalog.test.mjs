@@ -10,6 +10,23 @@ await import('../preload.js');
 const {LibraryPreload} = globalThis.window;
 delete globalThis.window;
 
+test('each song has its own widescreen WebP cover, independent of the player poster', async () => {
+  const images = new Set();
+  for (const song of videos) {
+    assert(song.cover && song.cover !== song.poster,song.id);
+    const bytes = await read(song.cover);
+    assert.equal(bytes.toString('ascii',8,12),'WEBP',song.id);
+    const format = bytes.toString('ascii',12,16);
+    const [width,height] = format === 'VP8X' ? [bytes.readUIntLE(24,3)+1,bytes.readUIntLE(27,3)+1]
+      : format === 'VP8L' ? [(bytes.readUInt16LE(21)&16383)+1,((bytes.readUInt32LE(21)>>>14)&16383)+1]
+      : format === 'VP8 ' ? [bytes.readUInt16LE(26)&16383,bytes.readUInt16LE(28)&16383] : [0,0];
+    assert(width > 0 && width * 9 === height * 16,song.id);
+    const id = createHash('sha256').update(bytes).digest('hex');
+    assert(!images.has(id),song.id);
+    images.add(id);
+  }
+});
+
 test('Die For You is selectable once, with synchronized lyrics and both tracks', () => {
   const entries = videos.filter(v => v.artist === 'Joji' && v.title === 'Die For You');
   assert.equal(entries.length,1);

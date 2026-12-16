@@ -19,29 +19,30 @@ function safeUrl(value) {
   } catch { return null; }
 }
 
-// Three photographic exposures, painted on one surface. Only scroll advances
-// the sequence after the opening, so the browser is idle while choosing a song.
-const frames = Array.from({length:12}, (_, i) => {
-  const image = new Image();
-  image.onload = () => draw(true);
-  image.src = 'assets/dance/' + String(i + 1).padStart(2,'0') + '.jpg';
-  return image;
-});
+// One contact sheet keeps all exposures in a single request and prevents
+// blank frames on a slow connection. The opening advances only at the top.
+const portrait = new Image();
+const frameCount = 8;
+portrait.onload = () => draw(true);
+portrait.src = 'assets/vocalist-01.webp';
 function draw(force) {
-  if (!force && lastFrame === frame) return;
+  if (!portrait.naturalWidth || (!force && lastFrame === frame)) return;
   lastFrame = frame;
   const w = canvas.width, h = canvas.height;
   if (!w || !h) return;
-  const width = h * 331 / 445;
-  const height = h;
+  const sw = portrait.naturalWidth / 4, sh = portrait.naturalHeight / 2;
+  // Keep the microphone in the composition even on narrow portrait screens.
+  const height = Math.min(h, w * 1.72);
+  const width = height * sw / sh;
   ctx.fillStyle = '#0b0b0b';
   ctx.fillRect(0,0,w,h);
   const sides = Math.ceil(w / (2 * width));
   for (let offset = -sides; offset <= sides; offset++) {
-    const image = frames[(frame + 12 + (offset % 4) * 3) % 12];
-    if (!image.naturalWidth) continue;
+    const n = (frame + frameCount + (offset % 4) * 2) % frameCount;
     ctx.globalAlpha = offset === 0 ? 1 : .49;
-    ctx.drawImage(image, Math.round((w-width)/2 + offset * (width+4)), (h-height)/2, Math.ceil(width), height);
+    const x = Math.max((w-width)/2, -width * .025) + offset * (width+4);
+    ctx.drawImage(portrait, (n%4)*sw+2, Math.floor(n/4)*sh+2, sw-4, sh-4,
+      Math.round(x), (h-height)/2, Math.ceil(width), height);
   }
   ctx.globalAlpha = 1;
 }
@@ -63,7 +64,7 @@ function update() {
   stage.classList.toggle('in-list', split > .87);
   if (scrollY > 0 && !motion.matches) {
     cancelAnimationFrame(raf);
-    frame = Math.floor(scrollY / 58) % 12;
+    frame = Math.floor(scrollY / 58) % frameCount;
     draw();
   }
   if (split < .5) return;
@@ -84,25 +85,25 @@ function update() {
 function requestUpdate() {
   if (!pending) { pending = true; requestAnimationFrame(update); }
 }
-function dance(time) {
+function advancePortrait(time) {
   if (scrollY > 0 || motion.matches || !panel.hidden || document.hidden) return;
-  if (time - lastDraw >= 115) {
-    frame = (frame+1)%12;
+  if (time - lastDraw >= 175) {
+    frame = (frame+1)%frameCount;
     lastDraw = time;
     draw();
   }
-  raf = requestAnimationFrame(dance);
+  raf = requestAnimationFrame(advancePortrait);
 }
-function resumeDance() {
+function resumeVocalist() {
   cancelAnimationFrame(raf);
-  if (!scrollY && panel.hidden && !document.hidden && !motion.matches) raf = requestAnimationFrame(dance);
+  if (!scrollY && panel.hidden && !document.hidden && !motion.matches) raf = requestAnimationFrame(advancePortrait);
 }
-addEventListener('scroll', () => { requestUpdate(); if (scrollY === 0) resumeDance(); }, {passive:true});
+addEventListener('scroll', () => { requestUpdate(); if (scrollY === 0) resumeVocalist(); }, {passive:true});
 addEventListener('resize', resize);
-motion.addEventListener?.('change', resumeDance);
-document.addEventListener('visibilitychange', resumeDance);
+motion.addEventListener?.('change', resumeVocalist);
+document.addEventListener('visibilitychange', resumeVocalist);
 resize();
-resumeDance();
+resumeVocalist();
 
 function playSong(song, source) {
   const url = safeUrl(song.url);
@@ -127,7 +128,7 @@ async function closePlayer() {
   preloader.hold(false);
   trigger?.focus({preventScroll:true});
   requestUpdate();
-  resumeDance();
+  resumeVocalist();
 }
 $('#close-player').addEventListener('click', closePlayer);
 for (const type of ['playing','pause','waiting','ended','emptied']) {

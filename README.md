@@ -13,7 +13,9 @@ All three applications are served directly by public GitHub Pages and require no
 
 The portal uses only local HTML, CSS and SVG. Edit `index.template.html` and `portal.css` for the gallery; edit `karaoke.template.html`, `style.css`, `app.js`, `player.js`, `streaming.js`, `fullscreen.js` and `lyrics.js` for the music library. Root-level `karaoke.html` keeps the existing relative catalog, media and audio URLs valid.
 
-Harvey’s Karaoke uses the public-domain Eadweard Muybridge dance plates from Harvey’s Watch List, played on a single canvas. Collection art is drawn from the existing videos. Cormorant Garamond and Jost are served locally with their SIL Open Font Licenses under `assets/fonts`. The player suspends the animation and retains the user's scroll and focus. Use Song list, Shuffle, the search shortcut /, or the compact view beside the filters. Reduced motion keeps the dance still.
+Carolynist uses a single contact sheet of eight generated photographs of a fictional singer at a ribbon microphone (assets/vocalist-01.webp). It follows the scroll and editorial typography of Harvey’s Watch List. The animation stops while the player is open or the document is hidden. Reduced motion holds one exposure. Cormorant Garamond and Jost are served locally with their SIL Open Font Licenses under assets/fonts. Use Song list, Shuffle, the search shortcut /, or the compact view beside the filters.
+
+Each cover under assets/covers-v2 is a hand-picked widescreen still from the corresponding local video except for four original illustrations created for So Handsome Hello (prismatic light), 30 (the birthday room), The Girl From Ipanema (a beach walk) and Forever (a golden record label). Preserve the existing poster separately. When updating art use a fresh URL, avoid embedded text, credits and transition frames, and review the subject at both cover and compact sizes. The home link stays at karaoke.html.
 
 ### Opening packs and full preloading
 
