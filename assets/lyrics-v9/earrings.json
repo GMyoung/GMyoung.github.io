@@ -1,0 +1,2102 @@
+{
+  "version": 1,
+  "language": "en",
+  "cues": [
+    {
+      "start": 1.283,
+      "end": 3.55,
+      "text": "Her love is in your head",
+      "words": [
+        {
+          "text": "Her",
+          "start": 1.283,
+          "end": 1.683,
+          "estimated": true
+        },
+        {
+          "text": "love",
+          "start": 1.683,
+          "end": 2.083,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 2.083,
+          "end": 2.483,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 2.483,
+          "end": 2.817,
+          "estimated": true
+        },
+        {
+          "text": "your",
+          "start": 2.817,
+          "end": 3.15,
+          "estimated": true
+        },
+        {
+          "text": "head",
+          "start": 3.15,
+          "end": 3.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 3.55,
+      "end": 6.55,
+      "text": "You lost your earrings in her bed",
+      "words": [
+        {
+          "text": "You",
+          "start": 3.55,
+          "end": 3.883,
+          "estimated": true
+        },
+        {
+          "text": "lost",
+          "start": 3.883,
+          "end": 4.283,
+          "estimated": true
+        },
+        {
+          "text": "your",
+          "start": 4.283,
+          "end": 4.683,
+          "estimated": true
+        },
+        {
+          "text": "earrings",
+          "start": 4.683,
+          "end": 5.483,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 5.483,
+          "end": 5.75,
+          "estimated": true
+        },
+        {
+          "text": "her",
+          "start": 5.75,
+          "end": 6.15,
+          "estimated": true
+        },
+        {
+          "text": "bed",
+          "start": 6.15,
+          "end": 6.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 6.55,
+      "end": 9.883,
+      "text": "You couldn't tell her that you lost 'em",
+      "words": [
+        {
+          "text": "You",
+          "start": 6.55,
+          "end": 6.883,
+          "estimated": true
+        },
+        {
+          "text": "couldn't",
+          "start": 6.883,
+          "end": 7.617,
+          "estimated": true
+        },
+        {
+          "text": "tell",
+          "start": 7.617,
+          "end": 8.083,
+          "estimated": true
+        },
+        {
+          "text": "her",
+          "start": 8.083,
+          "end": 8.417,
+          "estimated": true
+        },
+        {
+          "text": "that",
+          "start": 8.417,
+          "end": 8.75,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 8.75,
+          "end": 9.15,
+          "estimated": true
+        },
+        {
+          "text": "lost",
+          "start": 9.15,
+          "end": 9.617,
+          "estimated": true
+        },
+        {
+          "text": "'em",
+          "start": 9.617,
+          "end": 9.883,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 8
+      }
+    },
+    {
+      "start": 9.883,
+      "end": 12.883,
+      "text": "'Cause you're scared and you're not talking",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 9.883,
+          "end": 10.283,
+          "estimated": true
+        },
+        {
+          "text": "you're",
+          "start": 10.283,
+          "end": 10.483,
+          "estimated": true
+        },
+        {
+          "text": "scared",
+          "start": 10.483,
+          "end": 11.083,
+          "estimated": true
+        },
+        {
+          "text": "and",
+          "start": 11.083,
+          "end": 11.417,
+          "estimated": true
+        },
+        {
+          "text": "you're",
+          "start": 11.417,
+          "end": 11.75,
+          "estimated": true
+        },
+        {
+          "text": "not",
+          "start": 11.75,
+          "end": 12.083,
+          "estimated": true
+        },
+        {
+          "text": "talking",
+          "start": 12.083,
+          "end": 12.883,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 12.883,
+      "end": 15.55,
+      "text": "So you think of what to say",
+      "words": [
+        {
+          "text": "So",
+          "start": 12.883,
+          "end": 13.283,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 13.283,
+          "end": 13.683,
+          "estimated": true
+        },
+        {
+          "text": "think",
+          "start": 13.683,
+          "end": 14.083,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 14.083,
+          "end": 14.417,
+          "estimated": true
+        },
+        {
+          "text": "what",
+          "start": 14.417,
+          "end": 14.817,
+          "estimated": true
+        },
+        {
+          "text": "to",
+          "start": 14.817,
+          "end": 15.017,
+          "estimated": true
+        },
+        {
+          "text": "say",
+          "start": 15.017,
+          "end": 15.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 15.55,
+      "end": 18.55,
+      "text": "Then save it for another day",
+      "words": [
+        {
+          "text": "Then",
+          "start": 15.55,
+          "end": 15.75,
+          "estimated": true
+        },
+        {
+          "text": "save",
+          "start": 15.75,
+          "end": 16.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 16.35,
+          "end": 16.617,
+          "estimated": true
+        },
+        {
+          "text": "for",
+          "start": 16.617,
+          "end": 17.083,
+          "estimated": true
+        },
+        {
+          "text": "another",
+          "start": 17.083,
+          "end": 18.15,
+          "estimated": true
+        },
+        {
+          "text": "day",
+          "start": 18.15,
+          "end": 18.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 18.55,
+      "end": 21.55,
+      "text": "'Cause you just never had the heart",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 18.55,
+          "end": 18.883,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 18.883,
+          "end": 19.217,
+          "estimated": true
+        },
+        {
+          "text": "just",
+          "start": 19.217,
+          "end": 19.683,
+          "estimated": true
+        },
+        {
+          "text": "never",
+          "start": 19.683,
+          "end": 20.35,
+          "estimated": true
+        },
+        {
+          "text": "had",
+          "start": 20.35,
+          "end": 20.817,
+          "estimated": true
+        },
+        {
+          "text": "the",
+          "start": 20.817,
+          "end": 21.083,
+          "estimated": true
+        },
+        {
+          "text": "heart",
+          "start": 21.083,
+          "end": 21.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 21.55,
+      "end": 24.55,
+      "text": "Now they just drift further apart",
+      "words": [
+        {
+          "text": "Now",
+          "start": 21.55,
+          "end": 21.883,
+          "estimated": true
+        },
+        {
+          "text": "they",
+          "start": 21.883,
+          "end": 22.217,
+          "estimated": true
+        },
+        {
+          "text": "just",
+          "start": 22.217,
+          "end": 22.683,
+          "estimated": true
+        },
+        {
+          "text": "drift",
+          "start": 22.683,
+          "end": 23.083,
+          "estimated": true
+        },
+        {
+          "text": "further",
+          "start": 23.083,
+          "end": 23.817,
+          "estimated": true
+        },
+        {
+          "text": "apart",
+          "start": 23.817,
+          "end": 24.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 24.817,
+      "end": 30.417,
+      "text": "From you oh",
+      "words": [
+        {
+          "text": "From",
+          "start": 24.817,
+          "end": 25.217,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 25.217,
+          "end": 28.35,
+          "estimated": true
+        },
+        {
+          "text": "oh",
+          "start": 28.35,
+          "end": 30.417,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 3
+      }
+    },
+    {
+      "start": 30.883,
+      "end": 36.083,
+      "text": "From you oh",
+      "words": [
+        {
+          "text": "From",
+          "start": 30.883,
+          "end": 31.283,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 31.283,
+          "end": 34.35,
+          "estimated": true
+        },
+        {
+          "text": "oh",
+          "start": 34.35,
+          "end": 36.083,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 3
+      }
+    },
+    {
+      "start": 36.817,
+      "end": 42.483,
+      "text": "From you oh",
+      "words": [
+        {
+          "text": "From",
+          "start": 36.817,
+          "end": 37.283,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 37.283,
+          "end": 40.417,
+          "estimated": true
+        },
+        {
+          "text": "oh",
+          "start": 40.417,
+          "end": 42.483,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 3
+      }
+    },
+    {
+      "start": 42.883,
+      "end": 48.083,
+      "text": "From you oh",
+      "words": [
+        {
+          "text": "From",
+          "start": 42.883,
+          "end": 43.283,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 43.283,
+          "end": 46.35,
+          "estimated": true
+        },
+        {
+          "text": "oh",
+          "start": 46.35,
+          "end": 48.083,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 3
+      }
+    },
+    {
+      "start": 73.283,
+      "end": 75.55,
+      "text": "Her love is in your head",
+      "words": [
+        {
+          "text": "Her",
+          "start": 73.283,
+          "end": 73.617,
+          "estimated": true
+        },
+        {
+          "text": "love",
+          "start": 73.617,
+          "end": 74.083,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 74.083,
+          "end": 74.417,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 74.417,
+          "end": 74.75,
+          "estimated": true
+        },
+        {
+          "text": "your",
+          "start": 74.75,
+          "end": 75.15,
+          "estimated": true
+        },
+        {
+          "text": "head",
+          "start": 75.15,
+          "end": 75.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 75.55,
+      "end": 78.55,
+      "text": "You lost your earrings in her bed",
+      "words": [
+        {
+          "text": "You",
+          "start": 75.55,
+          "end": 75.883,
+          "estimated": true
+        },
+        {
+          "text": "lost",
+          "start": 75.883,
+          "end": 76.283,
+          "estimated": true
+        },
+        {
+          "text": "your",
+          "start": 76.283,
+          "end": 76.683,
+          "estimated": true
+        },
+        {
+          "text": "earrings",
+          "start": 76.683,
+          "end": 77.417,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 77.417,
+          "end": 77.75,
+          "estimated": true
+        },
+        {
+          "text": "her",
+          "start": 77.75,
+          "end": 78.15,
+          "estimated": true
+        },
+        {
+          "text": "bed",
+          "start": 78.15,
+          "end": 78.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 78.55,
+      "end": 81.883,
+      "text": "You couldn't tell her that you lost 'em",
+      "words": [
+        {
+          "text": "You",
+          "start": 78.55,
+          "end": 78.883,
+          "estimated": true
+        },
+        {
+          "text": "couldn't",
+          "start": 78.883,
+          "end": 79.683,
+          "estimated": true
+        },
+        {
+          "text": "tell",
+          "start": 79.683,
+          "end": 80.15,
+          "estimated": true
+        },
+        {
+          "text": "her",
+          "start": 80.15,
+          "end": 80.417,
+          "estimated": true
+        },
+        {
+          "text": "that",
+          "start": 80.417,
+          "end": 80.75,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 80.75,
+          "end": 81.15,
+          "estimated": true
+        },
+        {
+          "text": "lost",
+          "start": 81.15,
+          "end": 81.617,
+          "estimated": true
+        },
+        {
+          "text": "'em",
+          "start": 81.617,
+          "end": 81.883,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 8
+      }
+    },
+    {
+      "start": 81.883,
+      "end": 84.817,
+      "text": "'Cause you're scared and you're not talking",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 81.883,
+          "end": 82.283,
+          "estimated": true
+        },
+        {
+          "text": "you're",
+          "start": 82.283,
+          "end": 82.483,
+          "estimated": true
+        },
+        {
+          "text": "scared",
+          "start": 82.483,
+          "end": 83.15,
+          "estimated": true
+        },
+        {
+          "text": "and",
+          "start": 83.15,
+          "end": 83.417,
+          "estimated": true
+        },
+        {
+          "text": "you're",
+          "start": 83.417,
+          "end": 83.75,
+          "estimated": true
+        },
+        {
+          "text": "not",
+          "start": 83.75,
+          "end": 84.15,
+          "estimated": true
+        },
+        {
+          "text": "talking",
+          "start": 84.15,
+          "end": 84.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 84.817,
+      "end": 87.483,
+      "text": "So you think of what to say",
+      "words": [
+        {
+          "text": "So",
+          "start": 84.817,
+          "end": 85.217,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 85.217,
+          "end": 85.617,
+          "estimated": true
+        },
+        {
+          "text": "think",
+          "start": 85.617,
+          "end": 86.083,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 86.083,
+          "end": 86.417,
+          "estimated": true
+        },
+        {
+          "text": "what",
+          "start": 86.417,
+          "end": 86.817,
+          "estimated": true
+        },
+        {
+          "text": "to",
+          "start": 86.817,
+          "end": 87.017,
+          "estimated": true
+        },
+        {
+          "text": "say",
+          "start": 87.017,
+          "end": 87.483,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 87.55,
+      "end": 90.55,
+      "text": "Then save it for another day",
+      "words": [
+        {
+          "text": "Then",
+          "start": 87.55,
+          "end": 87.817,
+          "estimated": true
+        },
+        {
+          "text": "save",
+          "start": 87.817,
+          "end": 88.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 88.35,
+          "end": 88.617,
+          "estimated": true
+        },
+        {
+          "text": "for",
+          "start": 88.617,
+          "end": 89.083,
+          "estimated": true
+        },
+        {
+          "text": "another",
+          "start": 89.083,
+          "end": 90.15,
+          "estimated": true
+        },
+        {
+          "text": "day",
+          "start": 90.15,
+          "end": 90.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 90.55,
+      "end": 93.55,
+      "text": "'Cause you just never had the heart",
+      "words": [
+        {
+          "text": "'Cause",
+          "start": 90.55,
+          "end": 90.883,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 90.883,
+          "end": 91.217,
+          "estimated": true
+        },
+        {
+          "text": "just",
+          "start": 91.217,
+          "end": 91.683,
+          "estimated": true
+        },
+        {
+          "text": "never",
+          "start": 91.683,
+          "end": 92.417,
+          "estimated": true
+        },
+        {
+          "text": "had",
+          "start": 92.417,
+          "end": 92.817,
+          "estimated": true
+        },
+        {
+          "text": "the",
+          "start": 92.817,
+          "end": 93.15,
+          "estimated": true
+        },
+        {
+          "text": "heart",
+          "start": 93.15,
+          "end": 93.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 93.55,
+      "end": 96.55,
+      "text": "Now they just drift further apart",
+      "words": [
+        {
+          "text": "Now",
+          "start": 93.55,
+          "end": 93.883,
+          "estimated": true
+        },
+        {
+          "text": "they",
+          "start": 93.883,
+          "end": 94.217,
+          "estimated": true
+        },
+        {
+          "text": "just",
+          "start": 94.217,
+          "end": 94.683,
+          "estimated": true
+        },
+        {
+          "text": "drift",
+          "start": 94.683,
+          "end": 95.017,
+          "estimated": true
+        },
+        {
+          "text": "further",
+          "start": 95.017,
+          "end": 95.817,
+          "estimated": true
+        },
+        {
+          "text": "apart",
+          "start": 95.817,
+          "end": 96.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 96.817,
+      "end": 97.683,
+      "text": "From you",
+      "words": [
+        {
+          "text": "From",
+          "start": 96.817,
+          "end": 97.283,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 97.283,
+          "end": 97.683,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 2
+      }
+    },
+    {
+      "start": 97.683,
+      "end": 100.55,
+      "text": "Extra extra read all about it",
+      "words": [
+        {
+          "text": "Extra",
+          "start": 97.683,
+          "end": 98.417,
+          "estimated": true
+        },
+        {
+          "text": "extra",
+          "start": 98.417,
+          "end": 99.017,
+          "estimated": true
+        },
+        {
+          "text": "read",
+          "start": 99.017,
+          "end": 99.417,
+          "estimated": true
+        },
+        {
+          "text": "all",
+          "start": 99.417,
+          "end": 99.75,
+          "estimated": true
+        },
+        {
+          "text": "about",
+          "start": 99.75,
+          "end": 100.283,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 100.283,
+          "end": 100.55,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 100.617,
+      "end": 101.817,
+      "text": "Mac is in his feelings",
+      "words": [
+        {
+          "text": "Mac",
+          "start": 100.617,
+          "end": 100.95,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 100.95,
+          "end": 101.083,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 101.083,
+          "end": 101.217,
+          "estimated": true
+        },
+        {
+          "text": "his",
+          "start": 101.217,
+          "end": 101.35,
+          "estimated": true
+        },
+        {
+          "text": "feelings",
+          "start": 101.35,
+          "end": 101.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 101.817,
+      "end": 103.617,
+      "text": "and he can't get out of it",
+      "words": [
+        {
+          "text": "and",
+          "start": 101.817,
+          "end": 102.017,
+          "estimated": true
+        },
+        {
+          "text": "he",
+          "start": 102.017,
+          "end": 102.15,
+          "estimated": true
+        },
+        {
+          "text": "can't",
+          "start": 102.15,
+          "end": 102.483,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 102.483,
+          "end": 102.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 102.817,
+          "end": 103.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 103.15,
+          "end": 103.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 103.35,
+          "end": 103.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 103.683,
+      "end": 106.617,
+      "text": "Extra extra read all about it",
+      "words": [
+        {
+          "text": "Extra",
+          "start": 103.683,
+          "end": 104.417,
+          "estimated": true
+        },
+        {
+          "text": "extra",
+          "start": 104.417,
+          "end": 105.017,
+          "estimated": true
+        },
+        {
+          "text": "read",
+          "start": 105.017,
+          "end": 105.417,
+          "estimated": true
+        },
+        {
+          "text": "all",
+          "start": 105.417,
+          "end": 105.75,
+          "estimated": true
+        },
+        {
+          "text": "about",
+          "start": 105.75,
+          "end": 106.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 106.35,
+          "end": 106.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 106.617,
+      "end": 107.817,
+      "text": "Mac is in his feelings",
+      "words": [
+        {
+          "text": "Mac",
+          "start": 106.617,
+          "end": 106.95,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 106.95,
+          "end": 107.083,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 107.083,
+          "end": 107.217,
+          "estimated": true
+        },
+        {
+          "text": "his",
+          "start": 107.217,
+          "end": 107.417,
+          "estimated": true
+        },
+        {
+          "text": "feelings",
+          "start": 107.417,
+          "end": 107.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 107.817,
+      "end": 109.683,
+      "text": "and he can't get out of it",
+      "words": [
+        {
+          "text": "and",
+          "start": 107.817,
+          "end": 108.017,
+          "estimated": true
+        },
+        {
+          "text": "he",
+          "start": 108.017,
+          "end": 108.217,
+          "estimated": true
+        },
+        {
+          "text": "can't",
+          "start": 108.217,
+          "end": 108.55,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 108.55,
+          "end": 108.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 108.817,
+          "end": 109.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 109.15,
+          "end": 109.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 109.35,
+          "end": 109.683,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 109.683,
+      "end": 112.617,
+      "text": "Extra extra read all about it",
+      "words": [
+        {
+          "text": "Extra",
+          "start": 109.683,
+          "end": 110.417,
+          "estimated": true
+        },
+        {
+          "text": "extra",
+          "start": 110.417,
+          "end": 111.017,
+          "estimated": true
+        },
+        {
+          "text": "read",
+          "start": 111.017,
+          "end": 111.417,
+          "estimated": true
+        },
+        {
+          "text": "all",
+          "start": 111.417,
+          "end": 111.75,
+          "estimated": true
+        },
+        {
+          "text": "about",
+          "start": 111.75,
+          "end": 112.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 112.35,
+          "end": 112.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 112.683,
+      "end": 113.817,
+      "text": "Mac is in his feelings",
+      "words": [
+        {
+          "text": "Mac",
+          "start": 112.683,
+          "end": 112.95,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 112.95,
+          "end": 113.083,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 113.083,
+          "end": 113.217,
+          "estimated": true
+        },
+        {
+          "text": "his",
+          "start": 113.217,
+          "end": 113.417,
+          "estimated": true
+        },
+        {
+          "text": "feelings",
+          "start": 113.417,
+          "end": 113.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 113.817,
+      "end": 115.617,
+      "text": "and he can't get out of it",
+      "words": [
+        {
+          "text": "and",
+          "start": 113.817,
+          "end": 114.017,
+          "estimated": true
+        },
+        {
+          "text": "he",
+          "start": 114.017,
+          "end": 114.15,
+          "estimated": true
+        },
+        {
+          "text": "can't",
+          "start": 114.15,
+          "end": 114.55,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 114.55,
+          "end": 114.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 114.817,
+          "end": 115.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 115.15,
+          "end": 115.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 115.35,
+          "end": 115.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 115.683,
+      "end": 118.617,
+      "text": "Extra extra read all about it",
+      "words": [
+        {
+          "text": "Extra",
+          "start": 115.683,
+          "end": 116.417,
+          "estimated": true
+        },
+        {
+          "text": "extra",
+          "start": 116.417,
+          "end": 117.017,
+          "estimated": true
+        },
+        {
+          "text": "read",
+          "start": 117.017,
+          "end": 117.417,
+          "estimated": true
+        },
+        {
+          "text": "all",
+          "start": 117.417,
+          "end": 117.75,
+          "estimated": true
+        },
+        {
+          "text": "about",
+          "start": 117.75,
+          "end": 118.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 118.35,
+          "end": 118.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 118.683,
+      "end": 119.817,
+      "text": "Mac is in his feelings",
+      "words": [
+        {
+          "text": "Mac",
+          "start": 118.683,
+          "end": 118.883,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 118.883,
+          "end": 119.083,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 119.083,
+          "end": 119.217,
+          "estimated": true
+        },
+        {
+          "text": "his",
+          "start": 119.217,
+          "end": 119.417,
+          "estimated": true
+        },
+        {
+          "text": "feelings",
+          "start": 119.417,
+          "end": 119.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 119.817,
+      "end": 121.35,
+      "text": "and he can't get out of it",
+      "words": [
+        {
+          "text": "and",
+          "start": 119.817,
+          "end": 120.017,
+          "estimated": true
+        },
+        {
+          "text": "he",
+          "start": 120.017,
+          "end": 120.15,
+          "estimated": true
+        },
+        {
+          "text": "can't",
+          "start": 120.15,
+          "end": 120.483,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 120.483,
+          "end": 120.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 120.817,
+          "end": 121.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 121.15,
+          "end": 121.283,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 121.283,
+          "end": 121.35,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 121.35,
+      "end": 126.483,
+      "text": "From you ohh",
+      "words": [
+        {
+          "text": "From",
+          "start": 121.35,
+          "end": 121.417,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 121.417,
+          "end": 124.35,
+          "estimated": true
+        },
+        {
+          "text": "ohh",
+          "start": 124.35,
+          "end": 126.483,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 3
+      }
+    },
+    {
+      "start": 126.883,
+      "end": 132.15,
+      "text": "From you ohh",
+      "words": [
+        {
+          "text": "From",
+          "start": 126.883,
+          "end": 127.283,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 127.283,
+          "end": 130.283,
+          "estimated": true
+        },
+        {
+          "text": "ohh",
+          "start": 130.283,
+          "end": 132.15,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 3
+      }
+    },
+    {
+      "start": 133.683,
+      "end": 136.617,
+      "text": "Extra extra read all about it",
+      "words": [
+        {
+          "text": "Extra",
+          "start": 133.683,
+          "end": 134.417,
+          "estimated": true
+        },
+        {
+          "text": "extra",
+          "start": 134.417,
+          "end": 135.017,
+          "estimated": true
+        },
+        {
+          "text": "read",
+          "start": 135.017,
+          "end": 135.417,
+          "estimated": true
+        },
+        {
+          "text": "all",
+          "start": 135.417,
+          "end": 135.75,
+          "estimated": true
+        },
+        {
+          "text": "about",
+          "start": 135.75,
+          "end": 136.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 136.35,
+          "end": 136.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 136.683,
+      "end": 137.817,
+      "text": "Mac is in his feelings",
+      "words": [
+        {
+          "text": "Mac",
+          "start": 136.683,
+          "end": 136.883,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 136.883,
+          "end": 137.083,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 137.083,
+          "end": 137.217,
+          "estimated": true
+        },
+        {
+          "text": "his",
+          "start": 137.217,
+          "end": 137.417,
+          "estimated": true
+        },
+        {
+          "text": "feelings",
+          "start": 137.417,
+          "end": 137.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 137.817,
+      "end": 139.683,
+      "text": "and he can't get out of it",
+      "words": [
+        {
+          "text": "and",
+          "start": 137.817,
+          "end": 138.017,
+          "estimated": true
+        },
+        {
+          "text": "he",
+          "start": 138.017,
+          "end": 138.15,
+          "estimated": true
+        },
+        {
+          "text": "can't",
+          "start": 138.15,
+          "end": 138.55,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 138.55,
+          "end": 138.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 138.817,
+          "end": 139.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 139.15,
+          "end": 139.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 139.35,
+          "end": 139.683,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 139.683,
+      "end": 142.617,
+      "text": "Extra extra read all about it",
+      "words": [
+        {
+          "text": "Extra",
+          "start": 139.683,
+          "end": 140.417,
+          "estimated": true
+        },
+        {
+          "text": "extra",
+          "start": 140.417,
+          "end": 141.083,
+          "estimated": true
+        },
+        {
+          "text": "read",
+          "start": 141.083,
+          "end": 141.417,
+          "estimated": true
+        },
+        {
+          "text": "all",
+          "start": 141.417,
+          "end": 141.75,
+          "estimated": true
+        },
+        {
+          "text": "about",
+          "start": 141.75,
+          "end": 142.283,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 142.283,
+          "end": 142.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 6
+      }
+    },
+    {
+      "start": 142.683,
+      "end": 143.817,
+      "text": "Mac is in his feelings",
+      "words": [
+        {
+          "text": "Mac",
+          "start": 142.683,
+          "end": 142.883,
+          "estimated": true
+        },
+        {
+          "text": "is",
+          "start": 142.883,
+          "end": 143.083,
+          "estimated": true
+        },
+        {
+          "text": "in",
+          "start": 143.083,
+          "end": 143.217,
+          "estimated": true
+        },
+        {
+          "text": "his",
+          "start": 143.217,
+          "end": 143.417,
+          "estimated": true
+        },
+        {
+          "text": "feelings",
+          "start": 143.417,
+          "end": 143.817,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 143.817,
+      "end": 145.617,
+      "text": "and he can't get out of it",
+      "words": [
+        {
+          "text": "and",
+          "start": 143.817,
+          "end": 144.15,
+          "estimated": true
+        },
+        {
+          "text": "he",
+          "start": 144.15,
+          "end": 144.35,
+          "estimated": true
+        },
+        {
+          "text": "can't",
+          "start": 144.35,
+          "end": 144.55,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 144.55,
+          "end": 144.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 144.817,
+          "end": 145.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 145.15,
+          "end": 145.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 145.35,
+          "end": 145.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 7
+      }
+    },
+    {
+      "start": 145.683,
+      "end": 147.15,
+      "text": "Can't get out of it",
+      "words": [
+        {
+          "text": "Can't",
+          "start": 145.683,
+          "end": 146.017,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 146.017,
+          "end": 146.283,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 146.283,
+          "end": 146.617,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 146.617,
+          "end": 146.817,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 146.817,
+          "end": 147.15,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 147.15,
+      "end": 148.617,
+      "text": "Can't get out of it",
+      "words": [
+        {
+          "text": "Can't",
+          "start": 147.15,
+          "end": 147.55,
+          "estimated": true
+        },
+        {
+          "text": "get",
+          "start": 147.55,
+          "end": 147.817,
+          "estimated": true
+        },
+        {
+          "text": "out",
+          "start": 147.817,
+          "end": 148.15,
+          "estimated": true
+        },
+        {
+          "text": "of",
+          "start": 148.15,
+          "end": 148.35,
+          "estimated": true
+        },
+        {
+          "text": "it",
+          "start": 148.35,
+          "end": 148.617,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 5
+      }
+    },
+    {
+      "start": 149.883,
+      "end": 151.417,
+      "text": "Okay well I hope you like my mixtape",
+      "words": [
+        {
+          "text": "Okay",
+          "start": 149.883,
+          "end": 150.217,
+          "estimated": true
+        },
+        {
+          "text": "well",
+          "start": 150.217,
+          "end": 150.417,
+          "estimated": true
+        },
+        {
+          "text": "I",
+          "start": 150.417,
+          "end": 150.55,
+          "estimated": true
+        },
+        {
+          "text": "hope",
+          "start": 150.55,
+          "end": 150.683,
+          "estimated": true
+        },
+        {
+          "text": "you",
+          "start": 150.683,
+          "end": 150.817,
+          "estimated": true
+        },
+        {
+          "text": "like",
+          "start": 150.817,
+          "end": 150.95,
+          "estimated": true
+        },
+        {
+          "text": "my",
+          "start": 150.95,
+          "end": 151.083,
+          "estimated": true
+        },
+        {
+          "text": "mixtape",
+          "start": 151.083,
+          "end": 151.417,
+          "estimated": true
+        }
+      ],
+      "wordTiming": {
+        "method": "aligned-video-highlight",
+        "source": "Sing King yXc7AyZXLs8",
+        "matchedWords": 0,
+        "estimatedWords": 8
+      }
+    }
+  ]
+}

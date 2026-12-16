@@ -218,12 +218,19 @@ function setLayout(compact) {
   $('#layout').title = compact ? 'Show large artwork' : 'Compact list';
   requestUpdate();
 }
-try { setLayout(localStorage.getItem('karaoke.compact') === 'true'); } catch {}
+// Start in list view even when the browser disallows local storage.
+let compactDefault = true;
+try { compactDefault = localStorage.getItem('karaoke.compact') !== 'false'; } catch {}
+setLayout(compactDefault);
 $('#layout').addEventListener('click', () => {
+  const bar = $('.toolbar');
+  const top = getComputedStyle(bar).position === 'sticky' ? bar.getBoundingClientRect().bottom : 68;
+  const midList = $('#songs').getBoundingClientRect().top < -60;
+  const anchor = midList && [...list.children].find(row => row.getBoundingClientRect().bottom > top + 8);
   const compact = !list.classList.contains('compact');
   setLayout(compact);
   try { localStorage.setItem('karaoke.compact',String(compact)); } catch {}
-  $('#songs').scrollIntoView();
+  if (anchor) scrollBy(0,anchor.getBoundingClientRect().top - top);
 });
 document.addEventListener('keydown',event => {
   if ($('#preload-panel').open) return;

@@ -2890,6 +2890,213 @@
         "bytes": 528368,
         "remaining": 36644110
       }
+    },
+    {
+      "id": "earrings-karaoke",
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "type": "karaoke",
+      "duration": "2:32",
+      "label": "Official visualizer · synced karaoke lyrics",
+      "url": "media/streams-v9/earrings-karaoke/compatibility-360p.mp4",
+      "cover": "assets/covers-v2/earrings-karaoke.webp",
+      "poster": "assets/earrings-v1.jpg",
+      "karaoke": true,
+      "defaultAudio": "karaoke",
+      "audio": {
+        "original": "audio/earrings-original-v1.m4a",
+        "karaoke": "audio/earrings-karaoke-v1.m4a"
+      },
+      "instrumentalSource": {
+        "url": "https://www.youtube.com/watch?v=a4tdS3IB294",
+        "kind": "original"
+      },
+      "lyrics": {
+        "url": "assets/lyrics-v9/earrings.json",
+        "vtt": "assets/lyrics-v9/earrings-current.vtt",
+        "language": "en",
+        "showCurrent": true,
+        "placement": "bottom"
+      },
+      "sourceHeight": 1080,
+      "streaming": {
+        "url": "media/streams-v9/earrings-karaoke/video-only.m3u8",
+        "variants": [
+          {
+            "height": 360,
+            "bandwidth": 564000,
+            "url": "media/streams-v9/earrings-karaoke/360p-video-only.m3u8"
+          },
+          {
+            "height": 720,
+            "bandwidth": 1495000,
+            "url": "media/streams-v9/earrings-karaoke/720p-video-only.m3u8"
+          },
+          {
+            "height": 1080,
+            "bandwidth": 3813000,
+            "url": "media/streams-v9/earrings-karaoke/1080p-video-only.m3u8"
+          }
+        ],
+        "videoOnly": {
+          "url": "media/streams-v9/earrings-karaoke/video-only.m3u8",
+          "variants": [
+            {
+              "height": 360,
+              "bandwidth": 564000,
+              "url": "media/streams-v9/earrings-karaoke/360p-video-only.m3u8"
+            },
+            {
+              "height": 720,
+              "bandwidth": 1495000,
+              "url": "media/streams-v9/earrings-karaoke/720p-video-only.m3u8"
+            },
+            {
+              "height": 1080,
+              "bandwidth": 3813000,
+              "url": "media/streams-v9/earrings-karaoke/1080p-video-only.m3u8"
+            }
+          ]
+        },
+        "integrated": {
+          "mixStep": 20,
+          "switching": "alternate-audio",
+          "mixes": [
+            {
+              "value": 0,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/0/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 702000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/0/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1540000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/0/720p.m3u8"
+                },
+                {
+                  "height": 1080,
+                  "bandwidth": 3414000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/0/1080p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 20,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/20/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 702000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/20/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1540000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/20/720p.m3u8"
+                },
+                {
+                  "height": 1080,
+                  "bandwidth": 3414000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/20/1080p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 40,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/40/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 702000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/40/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1540000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/40/720p.m3u8"
+                },
+                {
+                  "height": 1080,
+                  "bandwidth": 3414000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/40/1080p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 60,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/60/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 702000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/60/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1540000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/60/720p.m3u8"
+                },
+                {
+                  "height": 1080,
+                  "bandwidth": 3414000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/60/1080p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 80,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/80/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 702000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/80/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1540000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/80/720p.m3u8"
+                },
+                {
+                  "height": 1080,
+                  "bandwidth": 3414000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/80/1080p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 100,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/100/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 702000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/100/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1540000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/100/720p.m3u8"
+                },
+                {
+                  "height": 1080,
+                  "bandwidth": 3414000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v3/earrings-karaoke/100/1080p.m3u8"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "fallbackHeight": 360,
+      "intro": {
+        "url": "assets/starts/earrings-karaoke.fd456f072c2b.bin",
+        "bytes": 557314,
+        "remaining": 23978008
+      }
     }
   ],
   "showPlaylist": false,

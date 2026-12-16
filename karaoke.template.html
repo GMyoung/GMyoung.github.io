@@ -37,9 +37,9 @@
     <div class="toolbar">
       <label class="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" aria-label="Search songs or artists" type="search" placeholder="Search songs or artists" autocomplete="off"><kbd>/</kbd></label>
       <div class="filter-bar"><div class="filters" aria-label="Video type"><button type="button" class="active" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="instrumental" aria-pressed="false">Instrumental</button><button type="button" data-filter="karaoke" aria-pressed="false">Karaoke</button></div>
-      <button id="layout" aria-pressed="false" aria-label="Compact list" title="Compact list"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h2m3 0h13M1 10h2m3 0h13M1 16h2m3 0h13"/></svg></button></div>
+      <button id="layout" aria-controls="video-list" aria-pressed="true" aria-label="Compact list" title="Show large artwork"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path class="list-icon" d="M1 4h2m3 0h13M1 10h2m3 0h13M1 16h2m3 0h13"/><path class="covers-icon" d="M2 2h16v12H2z M2 17h11 M2 12l5-5 5 5 3-3 3 3"/></svg></button></div>
     </div>
-    <ol id="video-list"></ol>
+    <ol id="video-list" class="compact"></ol>
     <p id="message" role="status">Loading songs…</p>
     <a href="#top" class="to-top">Back to top ↑</a>
   </section>

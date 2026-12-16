@@ -37,7 +37,12 @@ try {
   await slash.fill('Die For You');
   assert.equal(await page.locator('#video-list li').count(),1);
   await slash.fill('');
+  assert.equal(await page.locator('#layout').getAttribute('aria-pressed'),'true');
   await page.locator('#layout').click();
+  assert.equal(await page.locator('#layout').getAttribute('aria-pressed'),'false');
+  await page.reload();
+  await check(page,count => document.querySelectorAll('#video-list li').length === count,videos.length);
+  assert.equal(await page.locator('#layout').getAttribute('aria-pressed'),'false');
   await check(page,n => window.LibraryPreload.instance.ready.size === n,videos.length);
   // With the opening prepared, the player must start even if the host drops.
   await page.context().setOffline(true);
@@ -138,6 +143,20 @@ try {
   const mobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
   mobile.on('pageerror',error => errors.push(error.message));
   await mobile.goto(base);
+  await mobile.locator('.enter').tap();
+  await mobile.locator('#search').fill('Malcolm Todd');
+  await mobile.locator('#search').blur();
+  const options = mobile.locator('#video-list .song-title');
+  await options.first().waitFor();
+  assert.equal(await options.count(),2);
+  const rows = await options.evaluateAll(items => items.map(item => item.getBoundingClientRect().toJSON()));
+  assert(rows.every(rect => rect.height >= 44 && rect.width > mobile.viewportSize().width * .8 && rect.left >= 0 && rect.right <= mobile.viewportSize().width));
+  assert(rows[1].bottom <= mobile.viewportSize().height);
+  for (const button of await mobile.locator('.filters button,#layout').all()) {
+    const {width,height} = await button.boundingBox();
+    assert(width >= 44 && height >= 44);
+  }
+  await mobile.locator('#search').fill('');
   await open(mobile,'shes-a-big-boy-karaoke');
   const clock=await media(mobile);
   await switchTo(mobile,'original');

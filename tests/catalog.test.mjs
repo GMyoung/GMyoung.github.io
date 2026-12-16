@@ -33,6 +33,30 @@ test('Die For You is selectable once, with synchronized lyrics and both tracks',
   assert(entries[0].lyrics.showCurrent && entries[0].karaoke);
   assert(entries[0].audio.karaoke && entries[0].audio.original);
 });
+test('Earrings has one synchronized edition including the final vocal and the instrumental break', async () => {
+  const entries = videos.filter(v => v.artist === 'Malcolm Todd' && v.title === 'Earrings');
+  assert.equal(entries.length,1);
+  const [song] = entries;
+  assert(song.karaoke && song.lyrics.showCurrent && song.audio.karaoke && song.audio.original);
+  assert.equal(song.defaultAudio,'karaoke');
+  assert.deepEqual(song.streaming.videoOnly.variants.map(v => v.height),[360,720,1080]);
+  const {cues} = JSON.parse(await read(song.lyrics.url));
+  assert(cues[0].start < 2 && cues.at(-1).end > 150 && cues.at(-1).end <= 152);
+  assert(!cues.some(cue => cue.start < 68 && cue.end > 52));
+  const native = (await read(song.lyrics.vtt)).toString();
+  let end = 0;
+  for (const cue of cues) {
+    assert(cue.start >= end && cue.end > cue.start);
+    assert(native.includes(cue.text));
+    assert.equal(cue.words.map(w => w.text).join(' '),cue.text);
+    end = cue.start;
+    for (const word of cue.words) {
+      assert(word.start >= end && word.end > word.start && word.end <= cue.end);
+      end = word.end;
+    }
+    end = cue.end;
+  }
+});
 test('Vampira outro advances on the vocal, not halfway through the line', async () => {
   const {lyrics} = videos.find(v => v.id === 'vampira-karaoke');
   const {cues} = JSON.parse(await read(lyrics.url));

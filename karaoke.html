@@ -7,12 +7,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%230b0b0b'/%3E%3Ctext x='9' y='37' fill='%23f4ece4' font-family='serif' font-size='36'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/vocalist-01.webp" as="image">
 <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/catalog.1299c161d1.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="assets/style.fa6310493b.css">
+<link rel="preload" href="assets/catalog.803c5c3780.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/style.60c41b229d.css">
 <script src="assets/preload.05a9dd42b7.js" defer></script><script src="assets/streaming.13c32f96ce.js" defer></script>
 <script src="assets/lyrics.cbea2f9910.js" defer></script><script src="assets/fullscreen.8f57895aa6.js" defer></script>
 <script src="assets/player.ceba836fbf.js" defer></script><script src="assets/vendor/hls-1.7.4.min.js" defer></script>
-<script src="assets/app.fdd15279fa.js" defer></script>
+<script src="assets/app.dd4ca64a76.js" defer></script>
 </head>
 <body>
 <div id="browse">
@@ -37,9 +37,9 @@
     <div class="toolbar">
       <label class="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" aria-label="Search songs or artists" type="search" placeholder="Search songs or artists" autocomplete="off"><kbd>/</kbd></label>
       <div class="filter-bar"><div class="filters" aria-label="Video type"><button type="button" class="active" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="instrumental" aria-pressed="false">Instrumental</button><button type="button" data-filter="karaoke" aria-pressed="false">Karaoke</button></div>
-      <button id="layout" aria-pressed="false" aria-label="Compact list" title="Compact list"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h2m3 0h13M1 10h2m3 0h13M1 16h2m3 0h13"/></svg></button></div>
+      <button id="layout" aria-controls="video-list" aria-pressed="true" aria-label="Compact list" title="Show large artwork"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path class="list-icon" d="M1 4h2m3 0h13M1 10h2m3 0h13M1 16h2m3 0h13"/><path class="covers-icon" d="M2 2h16v12H2z M2 17h11 M2 12l5-5 5 5 3-3 3 3"/></svg></button></div>
     </div>
-    <ol id="video-list"></ol>
+    <ol id="video-list" class="compact"></ol>
     <p id="message" role="status">Loading songs…</p>
     <a href="#top" class="to-top">Back to top ↑</a>
   </section>
