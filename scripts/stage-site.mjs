@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 // the current catalog's reachable video/audio. No network, deletion, or overwriting.
 const ROOT_FILES = [
   'index.html', 'karaoke.html', 'app.js', 'player.js', 'streaming.js',
-  'lyrics.js', 'fullscreen.js', 'style.css', 'portal.css', 'videos.json',
+  'preload.js', 'lyrics.js', 'fullscreen.js', 'style.css', 'portal.css', 'videos.json',
   'icon.svg', 'robots.txt', '.nojekyll'
 ];
 const PUBLIC_DIRECTORIES = ['assets', 'ink', 'car-game'];

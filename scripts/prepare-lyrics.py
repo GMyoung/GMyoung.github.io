@@ -240,7 +240,7 @@ def main() -> None:
     args = parser.parse_args()
     root = args.source_root
     sources = [
-        ("die-for-you", ["die-for-you", "die-for-you-karaoke"], "en",
+        ("die-for-you", ["die-for-you-karaoke"], "en",
          lambda: read_srt(root / "die-for-you-karaoke-20261029/lyrics-v1/karaoke.srt")),
         ("data-and-picard", ["data-and-picard-lyrics"], "en",
          lambda: read_data_picard(root / "data-picard-lyrics-20261029/lyrics-cues.json")),
@@ -261,6 +261,8 @@ def main() -> None:
     args.output.mkdir(parents=True, exist_ok=True)
     manifest_path = args.output / "manifest.json"
     manifest = read_json(manifest_path) if args.only and manifest_path.is_file() else {"version": 1, "entries": {}}
+    if not args.only or "die-for-you" in args.only:
+        manifest["entries"].pop("die-for-you", None)
     counts = {}
     timing_counts = {}
     for name, ids, language, load in sources:
@@ -276,7 +278,7 @@ def main() -> None:
                  "vtt": f"{args.url_prefix.rstrip('/')}/{name}.vtt", "language": language}
         for catalog_id in ids:
             manifest["entries"][catalog_id] = entry.copy()
-            if catalog_id == "die-for-you" or catalog_id in args.show_current:
+            if catalog_id == "die-for-you-karaoke" or catalog_id in args.show_current:
                 (args.output / f"{name}-current.vtt").write_text(native_vtt(cues, show_current=True), encoding="utf-8")
                 manifest["entries"][catalog_id].update({"showCurrent": True,
                     "vtt": f"{args.url_prefix.rstrip('/')}/{name}-current.vtt"})

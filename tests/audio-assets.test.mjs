@@ -8,22 +8,28 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const catalog=JSON.parse(await readFile(path.join(root,'videos.json'),'utf8'));
 const cache=new Map();
+function asset(file) {
+  const volume='https://gmyoung.github.io/karaoke-media-1/';
+  return file.startsWith(volume) ? path.join(root,'../karaoke-media-1/public', file.slice(volume.length)) : path.join(root,file);
+}
 function duration(file) {
-  if(!cache.has(file)) cache.set(file,Number(JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','json',path.join(root,file)],{encoding:'utf8'})).format.duration));
+  if(!cache.has(file)) cache.set(file,Number(JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','json',asset(file)],{encoding:'utf8'})).format.duration));
   return cache.get(file);
 }
 const checks=[];
 for(const entry of catalog.videos) {
   const expected=duration(entry.url);
-  assert(entry.audio?.original && entry.audio?.karaoke,`${entry.id} requires both audio tracks`);
+  const single=['30-karaoke','forever-karaoke'].includes(entry.id);
+  assert.deepEqual(entry.streaming.integrated.mixes.map(m=>m.value),single ? [0] : [0,20,40,60,80,100]);
+  assert(entry.audio?.karaoke && (single ? !entry.audio.original : entry.audio.original),entry.id);
   const hashes=[];
-  for(const type of ['original','karaoke']) {
+  for(const type of single ? ['karaoke'] : ['original','karaoke']) {
     const file=entry.audio[type];
     assert(Math.abs(duration(file)-expected)<.15,`${entry.id} ${type} timeline length`);
-    hashes.push(createHash('sha256').update(await readFile(path.join(root,file))).digest('hex'));
+    hashes.push(createHash('sha256').update(await readFile(asset(file))).digest('hex'));
   }
-  assert.notEqual(hashes[0],hashes[1],`${entry.id} soundtracks must be distinct`);
-  checks.push(`${entry.id}: both distinct tracks match the video duration`);
+  if(!single) assert.notEqual(hashes[0],hashes[1],`${entry.id} soundtracks must be distinct`);
+  checks.push(`${entry.id} · ${hashes.length} aligned soundtrack(s)`);
 }
 await mkdir(path.join(root,'test-results'),{recursive:true});
 await writeFile(path.join(root,'test-results','audio-assets.json'),JSON.stringify({status:'passed',checks},null,2));

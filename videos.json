@@ -158,324 +158,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=0vNt2fSwRGY",
         "kind": "instrumental"
-      }
-    },
-    {
-      "id": "die-for-you",
-      "title": "Die For You",
-      "artist": "Joji",
-      "type": "instrumental",
-      "duration": "3:32",
-      "label": "Original music video",
-      "poster": "assets/die-for-you.jpg",
-      "url": "media/streams-v3/die-for-you/compatibility-360p.mp4",
-      "audio": {
-        "original": "audio/die-for-you-original-v1.m4a",
-        "karaoke": "audio/die-for-you-karaoke-v1.m4a"
       },
-      "defaultAudio": "karaoke",
-      "sourceHeight": 720,
-      "streaming": {
-        "url": "media/streams-v3/die-for-you/video-only.m3u8",
-        "variants": [
-          {
-            "height": 360,
-            "bandwidth": 621000,
-            "url": "media/streams-v3/die-for-you/360p-video-only.m3u8"
-          },
-          {
-            "height": 720,
-            "bandwidth": 1428000,
-            "url": "media/streams-v3/die-for-you/720p-video-only.m3u8"
-          }
-        ],
-        "videoOnly": {
-          "url": "media/streams-v3/die-for-you/video-only.m3u8",
-          "variants": [
-            {
-              "height": 360,
-              "bandwidth": 621000,
-              "url": "media/streams-v3/die-for-you/360p-video-only.m3u8"
-            },
-            {
-              "height": 720,
-              "bandwidth": 1428000,
-              "url": "media/streams-v3/die-for-you/720p-video-only.m3u8"
-            }
-          ]
-        },
-        "integrated": {
-          "mixStep": 20,
-          "switching": "alternate-audio",
-          "mixes": [
-            {
-              "value": 0,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/0/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 743000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/0/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1480000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/0/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 20,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/20/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 743000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/20/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1480000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/20/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 40,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/40/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 743000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/40/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1480000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/40/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 60,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/60/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 743000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/60/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1480000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/60/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 80,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/80/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 743000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/80/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1480000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/80/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 100,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/100/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 743000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/100/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1480000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/die-for-you/100/720p.m3u8"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "lyrics": {
-        "url": "assets/lyrics-v3/die-for-you.json",
-        "vtt": "assets/lyrics-v3/die-for-you-current.vtt",
-        "language": "en",
-        "showCurrent": true,
-        "placement": "bottom"
-      },
-      "fallbackHeight": 360,
-      "instrumentalSource": {
-        "url": "https://www.youtube.com/watch?v=1aOMOiiyIKg",
-        "kind": "instrumental"
-      }
-    },
-    {
-      "id": "nice-boys",
-      "title": "Nice Boys",
-      "artist": "TEMPOREX",
-      "type": "instrumental",
-      "duration": "2:59",
-      "label": "Manga edit · on-screen lyrics",
-      "karaoke": true,
-      "url": "media/streams-v3/nice-boys/compatibility-360p.mp4",
-      "audio": {
-        "original": "audio/nice-boys-original-v1.m4a",
-        "karaoke": "audio/nice-boys-karaoke-v1.m4a"
-      },
-      "defaultAudio": "karaoke",
-      "sourceHeight": 720,
-      "streaming": {
-        "url": "media/streams-v3/nice-boys/video-only.m3u8",
-        "variants": [
-          {
-            "height": 360,
-            "bandwidth": 560000,
-            "url": "media/streams-v3/nice-boys/360p-video-only.m3u8"
-          },
-          {
-            "height": 720,
-            "bandwidth": 1352000,
-            "url": "media/streams-v3/nice-boys/720p-video-only.m3u8"
-          }
-        ],
-        "videoOnly": {
-          "url": "media/streams-v3/nice-boys/video-only.m3u8",
-          "variants": [
-            {
-              "height": 360,
-              "bandwidth": 560000,
-              "url": "media/streams-v3/nice-boys/360p-video-only.m3u8"
-            },
-            {
-              "height": 720,
-              "bandwidth": 1352000,
-              "url": "media/streams-v3/nice-boys/720p-video-only.m3u8"
-            }
-          ]
-        },
-        "integrated": {
-          "mixStep": 20,
-          "switching": "alternate-audio",
-          "mixes": [
-            {
-              "value": 0,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/0/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 693000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/0/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1416000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/0/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 20,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/20/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 693000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/20/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1416000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/20/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 40,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/40/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 693000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/40/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1416000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/40/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 60,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/60/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 693000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/60/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1416000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/60/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 80,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/80/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 693000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/80/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1416000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/80/720p.m3u8"
-                }
-              ]
-            },
-            {
-              "value": 100,
-              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/100/master.m3u8",
-              "variants": [
-                {
-                  "height": 360,
-                  "bandwidth": 693000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/100/360p.m3u8"
-                },
-                {
-                  "height": 720,
-                  "bandwidth": 1416000,
-                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/100/720p.m3u8"
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "lyrics": {
-        "url": "assets/lyrics-v1/nice-boys.json",
-        "vtt": "assets/lyrics-v1/nice-boys.vtt",
-        "language": "en"
-      },
-      "fallbackHeight": 360,
-      "instrumentalSource": {
-        "url": "https://www.youtube.com/watch?v=T5jTCeouoBk",
-        "kind": "instrumental"
+      "cover": "assets/covers/hamantha.webp",
+      "intro": {
+        "url": "assets/starts/hamantha.22c7aa2e3cba.bin",
+        "bytes": 482396,
+        "remaining": 56872865
       }
     },
     {
@@ -636,6 +324,177 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=1aOMOiiyIKg",
         "kind": "instrumental"
+      },
+      "poster": "assets/die-for-you.jpg",
+      "cover": "assets/covers/die-for-you-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/die-for-you-karaoke.93623052d8e5.bin",
+        "bytes": 622060,
+        "remaining": 32946072
+      }
+    },
+    {
+      "id": "nice-boys",
+      "title": "Nice Boys",
+      "artist": "TEMPOREX",
+      "type": "instrumental",
+      "duration": "2:59",
+      "label": "Manga edit · on-screen lyrics",
+      "karaoke": true,
+      "url": "media/streams-v3/nice-boys/compatibility-360p.mp4",
+      "audio": {
+        "original": "audio/nice-boys-original-v1.m4a",
+        "karaoke": "audio/nice-boys-karaoke-v1.m4a"
+      },
+      "defaultAudio": "karaoke",
+      "sourceHeight": 720,
+      "streaming": {
+        "url": "media/streams-v3/nice-boys/video-only.m3u8",
+        "variants": [
+          {
+            "height": 360,
+            "bandwidth": 560000,
+            "url": "media/streams-v3/nice-boys/360p-video-only.m3u8"
+          },
+          {
+            "height": 720,
+            "bandwidth": 1352000,
+            "url": "media/streams-v3/nice-boys/720p-video-only.m3u8"
+          }
+        ],
+        "videoOnly": {
+          "url": "media/streams-v3/nice-boys/video-only.m3u8",
+          "variants": [
+            {
+              "height": 360,
+              "bandwidth": 560000,
+              "url": "media/streams-v3/nice-boys/360p-video-only.m3u8"
+            },
+            {
+              "height": 720,
+              "bandwidth": 1352000,
+              "url": "media/streams-v3/nice-boys/720p-video-only.m3u8"
+            }
+          ]
+        },
+        "integrated": {
+          "mixStep": 20,
+          "switching": "alternate-audio",
+          "mixes": [
+            {
+              "value": 0,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/0/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 693000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/0/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1416000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/0/720p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 20,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/20/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 693000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/20/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1416000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/20/720p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 40,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/40/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 693000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/40/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1416000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/40/720p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 60,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/60/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 693000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/60/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1416000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/60/720p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 80,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/80/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 693000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/80/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1416000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/80/720p.m3u8"
+                }
+              ]
+            },
+            {
+              "value": 100,
+              "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/100/master.m3u8",
+              "variants": [
+                {
+                  "height": 360,
+                  "bandwidth": 693000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/100/360p.m3u8"
+                },
+                {
+                  "height": 720,
+                  "bandwidth": 1416000,
+                  "url": "https://gmyoung.github.io/karaoke-media-1/media/native-audio-v2/nice-boys/100/720p.m3u8"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "lyrics": {
+        "url": "assets/lyrics-v1/nice-boys.json",
+        "vtt": "assets/lyrics-v1/nice-boys.vtt",
+        "language": "en"
+      },
+      "fallbackHeight": 360,
+      "instrumentalSource": {
+        "url": "https://www.youtube.com/watch?v=T5jTCeouoBk",
+        "kind": "instrumental"
+      },
+      "cover": "assets/covers/nice-boys.webp",
+      "intro": {
+        "url": "assets/starts/nice-boys.f3920221c948.bin",
+        "bytes": 584225,
+        "remaining": 27503726
       }
     },
     {
@@ -790,6 +649,12 @@
       "instrumentalSource": {
         "url": "https://www.bilibili.com/video/BV1RY411T75u/",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/bad-bad-water-english.webp",
+      "intro": {
+        "url": "assets/starts/bad-bad-water-english.1779fd0836d5.bin",
+        "bytes": 356537,
+        "remaining": 30922160
       }
     },
     {
@@ -990,6 +855,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=AZn6c4CeJCc",
         "kind": "original"
+      },
+      "cover": "assets/covers/data-and-picard-lyrics.webp",
+      "intro": {
+        "url": "assets/starts/data-and-picard-lyrics.8137f5d39c97.bin",
+        "bytes": 541694,
+        "remaining": 31538401
       }
     },
     {
@@ -1190,6 +1061,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=Z632ZJVNU-4",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/shes-a-big-boy-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/shes-a-big-boy-karaoke.a9e4f74ee001.bin",
+        "bytes": 582148,
+        "remaining": 44520304
       }
     },
     {
@@ -1391,6 +1268,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=aIt5U8VmqWc",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/odoriko-bilingual-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/odoriko-bilingual-karaoke.9faceeb4f3f2.bin",
+        "bytes": 406703,
+        "remaining": 37361827
       }
     },
     {
@@ -1585,6 +1468,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=ECI3IWM6w8A",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/so-handsome-hello-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/so-handsome-hello-karaoke.daff905c8cfb.bin",
+        "bytes": 582954,
+        "remaining": 36083907
       }
     },
     {
@@ -1673,6 +1562,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=MUrXI15dDqY",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/30-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/30-karaoke.138b4564ab61.bin",
+        "bytes": 294676,
+        "remaining": 5987172
       }
     },
     {
@@ -1867,6 +1762,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=nvITE8ezJ-w",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/the-girl-from-ipanema-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/the-girl-from-ipanema-karaoke.c8b28008c344.bin",
+        "bytes": 594773,
+        "remaining": 31527681
       }
     },
     {
@@ -2068,6 +1969,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=Dj-cE26kHOQ",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/slow-dancing-in-the-dark-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/slow-dancing-in-the-dark-karaoke.29c6b130efe1.bin",
+        "bytes": 562834,
+        "remaining": 33160855
       }
     },
     {
@@ -2269,6 +2176,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=P0HQPRtnbws",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/breathe-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/breathe-karaoke.8a0fd0f6ba61.bin",
+        "bytes": 434238,
+        "remaining": 28655021
       }
     },
     {
@@ -2288,8 +2201,8 @@
         "karaoke": "audio/vampira-karaoke-karaoke-v1.m4a"
       },
       "lyrics": {
-        "url": "assets/lyrics-v4/vampira.json",
-        "vtt": "assets/lyrics-v4/vampira-current.vtt",
+        "url": "assets/lyrics-v8/vampira.json",
+        "vtt": "assets/lyrics-v8/vampira-current.vtt",
         "language": "en",
         "showCurrent": true,
         "placement": "bottom"
@@ -2470,6 +2383,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=M4MWqZKrWSk",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/vampira-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/vampira-karaoke.05b7ff143825.bin",
+        "bytes": 307114,
+        "remaining": 14794550
       }
     },
     {
@@ -2671,6 +2590,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=hj9k6-csbos",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/birdbrain-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/birdbrain-karaoke.a5b3ba14e7e4.bin",
+        "bytes": 586853,
+        "remaining": 40705043
       }
     },
     {
@@ -2751,6 +2676,12 @@
       "instrumentalSource": {
         "url": "https://www.youtube.com/watch?v=dcWqROxKV4E",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/forever-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/forever-karaoke.8e9c8393825d.bin",
+        "bytes": 159032,
+        "remaining": 4132149
       }
     },
     {
@@ -2952,6 +2883,12 @@
       "instrumentalSource": {
         "url": "https://www.bilibili.com/video/BV1BzL1z7EDy/",
         "kind": "instrumental"
+      },
+      "cover": "assets/covers/ma-karaoke.webp",
+      "intro": {
+        "url": "assets/starts/ma-karaoke.cf018883c498.bin",
+        "bytes": 528368,
+        "remaining": 36644110
       }
     }
   ],

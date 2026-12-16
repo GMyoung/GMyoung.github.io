@@ -36,6 +36,21 @@ class LyricPreview {
     this.overlay?.append(this.lines);
     this.button = root.querySelector('#lyrics-toggle');
     this.modeButton = root.querySelector('#lyrics-mode-toggle');
+    this.sizeControl = root.querySelector('#caption-size');
+    this.stage = root.querySelector('.picture-stage');
+    try {
+      const saved = localStorage.getItem('karaoke.captionScale');
+      if ([...this.sizeControl.options].some(option => option.value === saved)) this.sizeControl.value = saved;
+    } catch { /* Storage can be disabled. */ }
+    const resize = () => this.fitLyrics();
+    this.sizeControl?.addEventListener('change', () => {
+      try { localStorage.setItem('karaoke.captionScale', this.sizeControl.value); } catch {}
+      resize();
+    });
+    video.addEventListener('resize', resize);
+    window.addEventListener('resize', resize);
+    if (window.ResizeObserver && this.stage) new ResizeObserver(resize).observe(this.stage);
+    new MutationObserver(resize).observe(root, {attributes:true, attributeFilter:['class','style']});
     this.currentOnly = false;
     try { this.currentOnly = localStorage.getItem('karaoke.lyrics.currentOnly') === 'true'; } catch { /* Session preference still works. */ }
     this.enabled = true;
@@ -104,9 +119,12 @@ class LyricPreview {
     if (!url || !this.overlay) return;
     this.controller = new AbortController();
     try {
-      const response = await fetch(url, { signal: this.controller.signal, credentials: 'same-origin' });
-      if (!response.ok) throw new Error('Lyrics unavailable');
-      const data = await response.json();
+      let data = window.LibraryPreload?.instance?.lyrics.get(url);
+      if (!data) {
+        const response = await fetch(url, { signal: this.controller.signal, credentials: 'same-origin' });
+        if (!response.ok) throw new Error('Lyrics unavailable');
+        data = await response.json();
+      }
       if (generation !== this.generation) return;
       this.bilingual = this.japaneseLayout || entry.lyrics.language === 'ja-Latn';
       this.overlay.classList.toggle('bilingual', this.bilingual);
@@ -145,6 +163,10 @@ class LyricPreview {
   }
 
   updateButton() {
+    if (this.sizeControl) {
+      this.sizeControl.parentElement.hidden = !this.cues.length;
+      this.sizeControl.disabled = !this.enabled;
+    }
     if (this.modeButton) {
       this.modeButton.hidden = !this.cues.length || !this.showCurrent;
       this.modeButton.disabled = !this.enabled;
@@ -265,6 +287,34 @@ class LyricPreview {
     return null;
   }
 
+  fitLyrics() {
+    if (!this.stage || this.overlay?.hidden || this.root.hidden) return;
+    const {clientWidth:width, clientHeight:height} = this.stage;
+    if (!width || !height) return;
+    const ratio = this.video.videoWidth / this.video.videoHeight || 16/9;
+    const pictureHeight = Math.min(height, width / ratio);
+    const scale = Number(this.sizeControl?.value) || 1;
+    const factor = this.japaneseLayout ? .043 : this.externalCaptions ? .055 : .041;
+    const large = Math.max(this.japaneseLayout ? 12 : 14, Math.min(width * .038, pictureHeight * factor));
+    const set = px => this.overlay.style.setProperty('--lyric-px', px.toFixed(2) + 'px');
+    const target = large * scale;
+    set(target);
+    if (!this.externalCaptions) return;
+    // Measure only on phrase / geometry changes, never on the word animation clock.
+    const bottom = parseFloat(getComputedStyle(this.lines).bottom) || 0;
+    const limit = Math.min(height * .53, height - bottom - Math.min(height * .18, 85));
+    const fits = () => this.lines.offsetHeight <= limit && this.lines.scrollWidth <= this.lines.clientWidth + 1;
+    if (fits()) return;
+    let low = Math.min(11, target), high = target;
+    for (let i = 0; i < 6; i++) {
+      const mid = (low + high) / 2;
+      set(mid);
+      if (fits()) low = mid;
+      else high = mid;
+    }
+    set(low);
+  }
+
   render() {
     if (!this.overlay) return;
     const time = this.video.currentTime || 0;
@@ -273,6 +323,9 @@ class LyricPreview {
     const preview = visible && !currentOnly ? this.upcoming(time) : null;
     const candidate = this.cues[this.indexAt(time) - 1];
     const current = visible && this.showCurrent && candidate && time < candidate.end ? candidate : null;
+    const changed = this.fitCurrent !== current || this.fitNext !== preview?.cue;
+    this.fitCurrent = current;
+    this.fitNext = preview?.cue;
     this.overlay.hidden = !preview && !current;
     this.overlay.classList.toggle('has-current', Boolean(current));
     this.overlay.classList.toggle('current-only', currentOnly);
@@ -288,8 +341,10 @@ class LyricPreview {
         const state = cue === current && cue ? 'current' : cue ? 'next' : 'empty';
         this.renderSlot(this.slots[index], cue, state, time);
       }
+      if (changed) this.fitLyrics();
       return;
     }
+    if (changed) this.fitLyrics();
     this.upcomingGroup.hidden = !preview;
     this.currentText.hidden = !current;
     if (current && this.bilingual && this.renderedCurrent !== current) {

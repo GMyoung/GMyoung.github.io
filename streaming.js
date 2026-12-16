@@ -4,6 +4,14 @@
 // Apple uses native HLS; other browsers use hls.js with the same audio rendition.
 // Throughput is observed from normal fragment downloads; no speed test runs on open.
 class AdaptiveStream {
+  static prefersNative(video) {
+    const agent = navigator.userAgent || '';
+    const appleMobile = /iPad|iPhone|iPod/.test(agent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    return Boolean(video.canPlayType('application/vnd.apple.mpegurl')) && (appleMobile ||
+      (/Safari/.test(agent) && !/Chrome|Chromium|Android|Edg|OPR/.test(agent)));
+  }
+
   constructor(player) {
     this.player = player;
     this.video = player.video;
@@ -15,6 +23,9 @@ class AdaptiveStream {
     this.videoOnly = false;
     this.selected = 'original';
     this.quality?.addEventListener('change', () => player.changeQuality(this.quality.value));
+    for (const event of ['offline','online']) window.addEventListener(event, () => {
+      if (this.hls && this.selected === 'auto') this.applyHlsQuality();
+    });
     this.check?.addEventListener('click', () => this.checkConnection());
     this.video.addEventListener('timeupdate', () => this.updateStats());
     this.video.addEventListener('progress', () => this.updateStats());
@@ -44,11 +55,7 @@ class AdaptiveStream {
     };
     const videoOnly = readDescriptor(entry.streaming?.videoOnly);
     const nativeHls = Boolean(this.video.canPlayType('application/vnd.apple.mpegurl'));
-    const agent = navigator.userAgent || '';
-    const appleMobile = /iPad|iPhone|iPod/.test(agent) ||
-      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    this.preferNative = nativeHls && (appleMobile ||
-      (/Safari/.test(agent) && !/Chrome|Chromium|Android|Edg|OPR/.test(agent)));
+    this.preferNative = AdaptiveStream.prefersNative(this.video);
     this.integratedMixes = (Array.isArray(entry.streaming?.integrated?.mixes) ? entry.streaming.integrated.mixes : []).map(mix => ({
       value: Number(mix.value), ...readDescriptor(mix)
     })).filter(mix => Number.isFinite(mix.value) && mix.value >= 0 && mix.value <= 100 && mix.url && mix.variants);
@@ -113,6 +120,7 @@ class AdaptiveStream {
       this.mode = 'hls';
       const Hls = window.Hls;
       const hls = this.hls = new Hls({
+        ...window.LibraryPreload?.instance?.hlsConfig(Hls),
         enableWorker: true,
         lowLatencyMode: false,
         autoStartLoad: false,
@@ -167,14 +175,17 @@ class AdaptiveStream {
         if (!current() || data.frag?.type !== 'main') return;
         const stats = data.stats || data.frag?.stats;
         const ms = stats?.loading?.end - stats?.loading?.start;
-        if (ms > 0 && stats.loaded > 0) {
+        this.fromLibrary = Boolean(stats?.fromLibrary);
+        if (!this.fromLibrary && ms > 0 && stats.loaded > 0) {
           const sample = stats.loaded * 8 / ms / 1000;
           this.mbps = this.mbps === null ? sample : this.mbps * .6 + sample * .4;
         }
         this.updateStats();
       });
-      hls.on(Hls.Events.FRAG_BUFFERED, () => {
-        if (current()) clearTimeout(this.recoveryTimer);
+      hls.on(Hls.Events.FRAG_BUFFERED, (_, data) => {
+        if (!current()) return;
+        if (this.bufferAhead() > 0) clearTimeout(this.startupTimer);
+        clearTimeout(this.recoveryTimer);
       });
       hls.on(Hls.Events.ERROR, (_, data) => {
         if (!current() || !data.fatal) return;
@@ -188,6 +199,9 @@ class AdaptiveStream {
           hls.recoverMediaError();
         } else fail();
       });
+      this.startupTimer = setTimeout(() => {
+        if (current() && this.player.intentPlaying && !this.bufferAhead()) fail();
+      }, 12000);
       hls.attachMedia(this.video);
     } else {
       this.mode = 'native';
@@ -230,7 +244,9 @@ class AdaptiveStream {
   applyHlsQuality() {
     if (!this.hls) return;
     const index = this.hls.levels.findIndex(level => String(level.height) === this.selected);
-    this.hls.nextLevel = this.selected === 'auto' ? -1 : index;
+    // Offline auto playback must stay on the prepared 360p rendition even for
+    // artwork videos whose HD bitrate would fit the default ABR estimate.
+    this.hls.nextLevel = this.selected === 'auto' ? (navigator.onLine ? -1 : 0) : index;
   }
 
   changeInPlace(quality) {
@@ -350,7 +366,7 @@ class AdaptiveStream {
     if (!this.stats) return;
     const height = this.height || (this.mode === 'native' ? this.video.videoHeight : null);
     const label = this.selected === 'original' ? (this.fallbackLabel || 'Original') : this.selected === 'auto' ? `Auto${height ? ` · ${height}p` : ''}` : `${this.selected}p`;
-    const speed = this.mbps !== null && this.mbps !== undefined ? `${this.mbps.toFixed(1)} Mbps media` : this.probeMbps ? `${this.probeMbps.toFixed(1)} Mbps sample` : this.mode === 'hls' ? 'Measuring while playing' : 'Use Check connection for speed';
+    const speed = this.fromLibrary ? 'Saved media' : this.mbps !== null && this.mbps !== undefined ? `${this.mbps.toFixed(1)} Mbps media` : this.probeMbps ? `${this.probeMbps.toFixed(1)} Mbps sample` : this.mode === 'hls' ? 'Measuring while playing' : 'Use Check connection for speed';
     const text = `${label} · ${this.probeMessage || speed} · ${Math.floor(this.bufferAhead())}s buffered`;
     if (this.stats.textContent !== text) this.stats.textContent = text;
   }
@@ -399,6 +415,8 @@ class AdaptiveStream {
 
   stop() {
     this.serial += 1;
+    this.fromLibrary = false;
+    clearTimeout(this.startupTimer);
     clearTimeout(this.recoveryTimer);
     clearTimeout(this.nativeTimer);
     this.settleMix(new DOMException('Source changed', 'AbortError'));

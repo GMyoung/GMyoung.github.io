@@ -1,40 +1,65 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
-import { chromium } from 'playwright-core';
+import {chromium} from 'playwright-core';
 
-const browser = await chromium.launch({channel:'chrome',headless:true});
-const base=process.env.BASE_URL || 'http://127.0.0.1:8780';
-const results=[];
+const base=new URL('/karaoke.html',process.env.BASE_URL || 'http://127.0.0.1:8780').href;
+const browser=await chromium.launch({channel:'chrome',headless:true});
+const song='[data-video-id="odoriko-bilingual-karaoke"] .song-title';
+const playing=page=>page.waitForFunction(()=>{
+  const video=document.querySelector('#player');
+  return video.currentTime>.45 && !video.paused && !video.muted;
+});
 try {
   const page=await browser.newPage();
   await page.goto(base);
-  await page.locator('[data-video-id="odoriko-bilingual-karaoke"] .song-title').click();
-  await page.waitForFunction(()=>document.querySelector('#player').currentTime>.4);
-  await page.locator('#theater-toggle').click();
+  await page.locator(song).click();
+  await playing(page);
   await page.locator('#fullscreen-toggle').click();
   await page.waitForFunction(()=>document.fullscreenElement);
   await page.locator('#close-player').click();
   await page.waitForFunction(()=>!document.fullscreenElement && document.querySelector('#player-panel').hidden);
-  assert.equal(await page.evaluate(()=>document.activeElement.closest('tr')?.dataset.videoId),'odoriko-bilingual-karaoke');
-  assert.equal(await page.evaluate(()=>[...document.querySelectorAll('audio')].every(a=>a.paused)),true);
-  results.push('Closing from full screen exits the overlay, stops audio and returns focus to the song');
+  assert(await page.locator(song).evaluate(el=>document.activeElement===el));
+  assert(await page.evaluate(()=>[...document.querySelectorAll('audio,video')].every(el=>el.paused)));
   await page.close();
 
   const failed=await browser.newPage();
-  await failed.route('**/audio/odoriko-karaoke-v1.m4a',route=>route.abort());
+  await failed.route('**/assets/starts/**',route=>route.fulfill({status:404}));
+  await failed.route('**/master.m3u8',route=>route.fulfill({status:404}));
   await failed.goto(base);
-  await failed.locator('[data-video-id="odoriko-bilingual-karaoke"] .song-title').click();
-  await failed.waitForFunction(()=>{
-    const v=document.querySelector('#player');return v.currentTime>.5 && v.controls && !v.muted;
-  });
-  const original=await failed.locator('#player').getAttribute('src');
-  await failed.locator('#theater-toggle').click();
-  assert.equal(await failed.locator('#player').getAttribute('src'),original);
-  assert.equal(await failed.locator('#player-status').isVisible(),true);
-  results.push('If the active audio fails, the same video continues with its native audio');
+  await failed.locator(song).click();
+  await playing(failed);
+  assert.match(await failed.locator('#player').getAttribute('src'),/compatibility-360p\.mp4/);
+  assert(await failed.locator('#vocal-mix').isDisabled());
+  assert(await failed.locator('#audio-toggle').isHidden());
   await failed.close();
 
-  await mkdir(new URL('../test-results/',import.meta.url),{recursive:true});
-  await writeFile(new URL('../test-results/cinema-fallback.json',import.meta.url),JSON.stringify({status:'passed',checks:results},null,2));
-  console.log(JSON.stringify({status:'passed',checks:results},null,2));
+  const inactive=await browser.newPage();
+  await inactive.route('**/assets/starts/**',route=>route.fulfill({status:404}));
+  await inactive.route('**/audio/**/100/**',route=>route.fulfill({status:404}));
+  await inactive.goto(base);
+  await inactive.locator(song).click();
+  await playing(inactive);
+  const position=await inactive.locator('#player').evaluate(v=>v.currentTime);
+  await inactive.locator('#audio-toggle').click();
+  await inactive.waitForFunction(()=>document.querySelector('#audio-toggle').getAttribute('aria-busy')==='false');
+  assert.equal(await inactive.locator('#audio-toggle').getAttribute('data-current-audio'),'karaoke');
+  await inactive.waitForFunction(t=>document.querySelector('#player').currentTime>t+.5,position);
+  await inactive.close();
+
+  const legacy=await browser.newPage();
+  await legacy.route('**/assets/catalog.*.json',async route=>{
+    const response = await route.fetch();
+    const catalog = await response.json();
+    for (const entry of catalog.videos) {
+      delete entry.intro;
+      delete entry.audio;
+      delete entry.defaultAudio;
+      delete entry.streaming;
+    }
+    await route.fulfill({response,json:catalog});
+  });
+  await legacy.goto(base);
+  await legacy.locator(song).click();
+  await playing(legacy);
+  assert.match(await legacy.locator('#player').getAttribute('src'),/\.mp4$/);
+  assert(await legacy.locator('#vocal-mix').isHidden());
 } finally {await browser.close();}

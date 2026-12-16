@@ -17,7 +17,7 @@ const player = await readText('player.js');
 const playerPath = `assets/player.${hash(player)}.js`;
 await writeFile(new URL(playerPath, root), player);
 const extraScripts = {};
-for (const name of ['streaming', 'lyrics', 'fullscreen']) {
+for (const name of ['preload', 'streaming', 'lyrics', 'fullscreen']) {
   const content = await readText(`${name}.js`);
   const path = `assets/${name}.${hash(content)}.js`;
   await writeFile(new URL(path, root), content);
@@ -27,6 +27,7 @@ const styles = await readText('style.css');
 const stylesPath = `assets/style.${hash(styles)}.css`;
 await writeFile(new URL(stylesPath, root), styles);
 let karaoke = await readText('karaoke.template.html');
+karaoke = karaoke.replaceAll('videos.json', catalogPath);
 karaoke = karaoke.replace('href="style.css"', `href="${stylesPath}"`).replace('src="player.js"', `src="${playerPath}"`).replace('src="app.js"', `src="${scriptPath}"`);
 for (const [name, path] of Object.entries(extraScripts)) karaoke = karaoke.replace(`src="${name}.js"`, `src="${path}"`);
 await writeFile(new URL('karaoke.html', root), karaoke);

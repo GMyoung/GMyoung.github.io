@@ -1,12 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "die-for-you": {
-      "url": "assets/lyrics-v3/die-for-you.json",
-      "vtt": "assets/lyrics-v3/die-for-you-current.vtt",
-      "language": "en",
-      "showCurrent": true
-    },
     "die-for-you-karaoke": {
       "url": "assets/lyrics-v3/die-for-you.json",
       "vtt": "assets/lyrics-v3/die-for-you-current.vtt",

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "entries": {
+    "vampira-karaoke": {
+      "url": "assets/lyrics-v8/vampira.json",
+      "vtt": "assets/lyrics-v8/vampira-current.vtt",
+      "language": "en",
+      "showCurrent": true,
+      "placement": "bottom"
+    }
+  }
+}
