@@ -89,6 +89,20 @@ try {
   assert(!(await media(page)).paused);
   await page.locator('#close-player').click();
   assert((await media(page)).paused);
+  // The Breathe line at 0:48 used to shrink to 11px at every text size
+  // because the decorative row shadow extended beyond the text box.
+  await page.setViewportSize({width:1580,height:1200});
+  await open(page,'breathe-karaoke');
+  await page.locator('#play-pause').click();
+  await page.locator('#seek').evaluate(el=>{el.value='48';el.dispatchEvent(new Event('input',{bubbles:true}));});
+  await page.locator('#caption-size').selectOption('1');
+  const current = page.locator('.karaoke-line[data-state=current]');
+  await current.waitFor();
+  const sizeRatio = () => current.evaluate(el => parseFloat(getComputedStyle(el).fontSize) / el.closest('.picture-stage').clientHeight);
+  assert(await sizeRatio() > .05,'Auto should use the available picture height');
+  await page.locator('#caption-size').selectOption('1.55');
+  assert(await sizeRatio() > .075,'TV should enlarge the same wrapped phrase');
+  await page.locator('#close-player').click();
   await open(page,'vampira-karaoke');
   await page.locator('#play-pause').click();
   await page.locator('#seek').evaluate(el=>{el.value='88.6'; el.dispatchEvent(new Event('input',{bubbles:true}));});

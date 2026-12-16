@@ -303,7 +303,11 @@ class LyricPreview {
     // Measure only on phrase / geometry changes, never on the word animation clock.
     const bottom = parseFloat(getComputedStyle(this.lines).bottom) || 0;
     const limit = Math.min(height * .53, height - bottom - Math.min(height * .18, 85));
-    const fits = () => this.lines.offsetHeight <= limit && this.lines.scrollWidth <= this.lines.clientWidth + 1;
+    // The row's decorative gradient extends 3% beyond both sides. Measuring
+    // the grid's scrollWidth would count that halo even for a single word.
+    const text = this.lines.querySelectorAll('.lyric-primary,.lyric-translation,.lyric-backing,.lyric-japanese,.lyric-english,.lyric-romaji');
+    const fits = () => this.lines.offsetHeight <= limit &&
+      Array.from(text).every(part => part.scrollWidth <= part.clientWidth + 1);
     if (fits()) return;
     let low = Math.min(11, target), high = target;
     for (let i = 0; i < 6; i++) {
