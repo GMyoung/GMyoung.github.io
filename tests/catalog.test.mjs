@@ -138,3 +138,17 @@ test('cached transfers do not become bandwidth estimates and late reads cannot r
   await new Promise(resolve => setImmediate(resolve));
   assert(!delivered);
 });
+
+test('Spaces and /k/ open the live Carolynist catalog and keep the other spaces local', async () => {
+  const catalog = 'https://carolynist.pages.dev/karaoke';
+  for (const file of ['index.template.html', 'index.html']) {
+    const home = (await read(file)).toString();
+    const target = label => home.match(new RegExp('<a\\b(?=[^>]*aria-labelledby="' + label + '")[^>]*href="([^"]+)"'))?.[1];
+    assert.equal(target('music-title'), catalog, file);
+    assert.equal(target('ink-title'), 'ink/', file);
+    assert.equal(target('drive-title'), 'car-game/?edition=world', file);
+  }
+  const shortcut = (await read('k/index.html')).toString();
+  assert.equal(shortcut.match(/<meta\b(?=[^>]*http-equiv="refresh")[^>]*content="0;url=([^"]+)"/i)?.[1], catalog);
+  assert.equal(shortcut.match(/<a\b[^>]*href="([^"]+)"/i)?.[1], catalog);
+});

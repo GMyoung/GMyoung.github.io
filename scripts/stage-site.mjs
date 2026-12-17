@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 // Keep public application snapshots and old hashed assets, but publish only
 // the current catalog's reachable video/audio. No network, deletion, or overwriting.
 const ROOT_FILES = [
-  'index.html', 'karaoke.html', 'app.js', 'player.js', 'streaming.js',
+  'index.html', 'k/index.html', 'karaoke.html', 'app.js', 'player.js', 'streaming.js',
   'preload.js', 'lyrics.js', 'fullscreen.js', 'style.css', 'portal.css', 'videos.json',
   'icon.svg', 'robots.txt', '.nojekyll'
 ];
